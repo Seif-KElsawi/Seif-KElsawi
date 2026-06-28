@@ -1,16 +1,14 @@
-## Hi there 👋
+### Seif Elsawi
 
-<!--
-**Seif-KElsawi/Seif-KElsawi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechatronics & robotics engineer by training, now a business analyst at McKinsey. I'm curious about how things work - across hardware and software - and I like building systems that make complex, real-world problems manageable.
 
-Here are some ideas to get you started:
+**Background**
+- MEng Mechatronics & Robotics Engineering (1st Class) - control systems, robotics, and the gap between a model and the physical system it controls.
+- Industrial year at the UK Atomic Energy Authority, on remote-handling robotics for the JET fusion reactor.
+- Now at McKinsey, across applied AI, data, financial modelling, and operations — including a past rotation at QuantumBlack (its AI arm) building LLM powered tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Interested in:** science and engineering broadly, computer hardware and software, AI / ML, and building automated systems - anything where I get to understand how a complex system works and then make something with it.
+
+**Outside that:** learning piano, chess, and padel. I like being a beginner :)
+
+**Find me:** [LinkedIn] www.linkedin.com/in/seif-elsawi-8abb11196
